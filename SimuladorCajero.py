@@ -11,13 +11,13 @@ while (i<num_operaciones):
     if operacion==1:
         print (saldo_inicial)
     elif operacion==2:
-        monto_a_retirar=float(input("Ingrese monto a retirar: $"))
-        while  (monto_a_retirar>0):
+        while  True:
+            monto_a_retirar=float(input("Ingrese monto a retirar: $"))
             if monto_a_retirar>saldo:
                 print("Fondos insuficientes")
+            elif monto_a_retirar<0:
+                print("Error: Ingrese un valor correcto")
             elif (monto_a_retirar>0 and monto_a_retirar<=saldo):
                 print(f"Su saldo actual es : ${saldo-monto_a_retirar:,.2f}")
-            break
-        else:
-            print("Error: digita un valor correcto")
+                break
     i+=1
