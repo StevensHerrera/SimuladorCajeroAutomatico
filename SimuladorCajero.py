@@ -20,4 +20,15 @@ while (i<num_operaciones):
             elif (monto_a_retirar>0 and monto_a_retirar<=saldo):
                 print(f"Su saldo actual es : ${saldo-monto_a_retirar:,.2f}")
                 break
+    elif operacion==3:
+            while True:
+                monto_a_consignar=float(input("Ingrese monto a consignar: $"))
+                if monto_a_consignar<0:
+                    print("Error: Ingrese un valor correcto.")
+                elif monto_a_consignar>0:
+                    print(f"Su saldo actual es: ${saldo+monto_a_consignar:,.2f}")
+                    break
+    else:
+        print("Opcion invalida.")    
     i+=1
+print("Gracias por usar el cajero automatico\n")
