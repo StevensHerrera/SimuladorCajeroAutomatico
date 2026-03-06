@@ -3,7 +3,7 @@ saldo=1000
 saldo_inicial=(f"${saldo:,.2f}")
 while True:
     try:
-        num_operaciones= int(input("Ingrese numero de operaciones: "))
+        num_operaciones= int(input("\nIngrese numero de operaciones: "))
         if num_operaciones<0:
             print("\nIngrese un valor positivo.")
             continue
